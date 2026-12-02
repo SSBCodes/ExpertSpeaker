@@ -77,7 +77,7 @@ Cloning downloads a local copy of `https://github.com/SSBCodes/ExpertSpeaker` on
 2. **Launch Git Bash:** Right-click on an empty space inside the folder and select **Open Git Bash here** *(on Windows 11, click **Show more options** first)*.
 3. **Run the Clone Command:** Type or paste the following command and press **Enter**:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/SSBCodes/ExpertSpeaker.git
    ```
 4. **Open the Project Folder:** Move into the newly downloaded folder:
    ```bash
