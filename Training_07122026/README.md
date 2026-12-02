@@ -1,6 +1,6 @@
-# Project Name
+# MOOC Training 07-Dec-2026
 
-A brief description of what this Python project does and who it is for.
+Live demo for MOOC Training session
 
 ## Prerequisites & Installing Python
 
